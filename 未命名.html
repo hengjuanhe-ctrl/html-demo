@@ -1,0 +1,1347 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>上海新励成图片规格规范</title>
+    <style>
+        :root {
+            /* 基础变量 */
+            --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            --border-radius-sm: 3px;
+            --border-radius-md: 6px;
+            --border-radius-lg: 8px;
+            
+            /* 颜色变量 */
+            --color-text-primary: #26215C;
+            --color-text-secondary: #534AB7;
+            --color-text-tertiary: #8A86B9;
+            --color-text-warning: #E24B4A;
+            --color-text-gold: #C9A84C;
+            
+            --color-background-primary: #FFFFFF;
+            --color-background-secondary: #F8F7FF;
+            --color-background-tertiary: #EEEDFE;
+            
+            --color-border-primary: #CECBF6;
+            --color-border-secondary: #AFA9EC;
+            --color-border-tertiary: #E0E0E0;
+            
+            /* 品牌色系 */
+            --color-brand-deep: #26215C;
+            --color-brand-mid: #7F77DD;
+            --color-brand-light: #EEEDFE;
+            --color-brand-gold: #C9A84C;
+            --color-brand-gray: #F5F4F0;
+            
+            /* 团单色系 */
+            --color-tuan-light: #EEEDFE;
+            --color-tuan-theme: #E6F1FB;
+            --color-tuan-convert: #EAF3DE;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            background-color: #FAFAFA;
+            color: var(--color-text-primary);
+            line-height: 1.5;
+            padding: 0 16px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .page {
+            padding: 2rem 0 4rem;
+        }
+
+        /* 章节样式 */
+        .chapter {
+            margin-bottom: 3rem;
+            background: var(--color-background-primary);
+            border-radius: var(--border-radius-lg);
+            padding: 1px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+        }
+
+        .ch-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--color-text-primary);
+            letter-spacing: 0.03em;
+            margin-bottom: 16px;
+            padding: 16px 20px;
+            border-bottom: 1px solid var(--color-border-tertiary);
+            background: var(--color-background-secondary);
+            border-radius: var(--border-radius-lg) var(--border-radius-lg) 0 0;
+        }
+
+        .divider {
+            height: 1px;
+            background: var(--color-border-tertiary);
+            margin: 2.5rem 0;
+        }
+
+        /* 卡片样式 */
+        .card {
+            background: var(--color-background-primary);
+            border-radius: var(--border-radius-lg);
+            overflow: hidden;
+            margin: 0 20px 16px;
+            border: 1px solid var(--color-border-tertiary);
+        }
+
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px 16px;
+            border-bottom: 1px solid var(--color-border-tertiary);
+            background: var(--color-background-secondary);
+        }
+
+        .num-badge {
+            font-size: 11px;
+            font-weight: 500;
+            padding: 3px 10px;
+            border-radius: 99px;
+            flex-shrink: 0;
+            background: var(--color-brand-light);
+            color: var(--color-brand-deep);
+        }
+
+        .card-title {
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--color-text-primary);
+            flex: 1;
+        }
+
+        .card-purpose {
+            font-size: 12px;
+            color: var(--color-text-tertiary);
+            white-space: nowrap;
+        }
+
+        /* 规格横幅 */
+        .spec-banner {
+            background: var(--color-background-secondary);
+            border-radius: var(--border-radius-lg);
+            padding: 20px;
+            margin: 0 20px 24px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            border: 1px solid var(--color-border-tertiary);
+        }
+
+        .sb-col .sb-label {
+            font-size: 12px;
+            color: var(--color-text-tertiary);
+            margin-bottom: 12px;
+            font-weight: 500;
+        }
+
+        .sb-type {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 16px;
+        }
+
+        .sb-type .st-badge {
+            font-size: 12px;
+            font-weight: 500;
+            padding: 3px 10px;
+            border-radius: 99px;
+        }
+
+        .frame-11, .frame-169 {
+            border-radius: 6px;
+            background: var(--color-brand-light);
+            border: 1.5px solid var(--color-brand-mid);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            gap: 4px;
+            flex-shrink: 0;
+        }
+
+        .frame-11 {
+            width: 80px;
+            height: 80px;
+        }
+
+        .frame-169 {
+            width: 140px;
+            height: 78px;
+        }
+
+        .frame-label {
+            font-size: 10px;
+            color: var(--color-brand-deep);
+            font-weight: 500;
+        }
+
+        .frame-size {
+            font-size: 9px;
+            color: var(--color-brand-mid);
+        }
+
+        .sb-notes {
+            font-size: 13px;
+            color: var(--color-text-secondary);
+            line-height: 1.7;
+        }
+
+        .sb-notes em {
+            font-style: normal;
+            color: var(--color-text-primary);
+            font-weight: 500;
+        }
+
+        /* 图片主体布局 */
+        .img-body {
+            display: grid;
+            grid-template-columns: auto 1fr 1fr;
+            gap: 0;
+        }
+
+        .img-preview {
+            padding: 16px;
+            border-right: 1px solid var(--color-border-tertiary);
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            align-items: center;
+            background: var(--color-background-secondary);
+        }
+
+        .pv-label {
+            font-size: 11px;
+            color: var(--color-text-tertiary);
+            text-align: center;
+            font-weight: 500;
+        }
+
+        /* 模拟样式 */
+        .mock-11, .mock-169 {
+            border-radius: 8px;
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            background: var(--color-brand-light);
+        }
+
+        .mock-11 {
+            width: 120px;
+            height: 120px;
+        }
+
+        .mock-169 {
+            width: 180px;
+            height: 101px;
+        }
+
+        .m-tag {
+            font-size: 9px;
+            padding: 2px 8px;
+            border-radius: 99px;
+            align-self: flex-start;
+            background: var(--color-border-primary);
+            color: var(--color-brand-deep);
+        }
+
+        .m-h1-11 {
+            font-size: 15px;
+            font-weight: 600;
+            line-height: 1.3;
+            color: var(--color-brand-deep);
+        }
+
+        .m-h1-169 {
+            font-size: 12px;
+            font-weight: 500;
+            line-height: 1.3;
+            color: var(--color-brand-deep);
+        }
+
+        .m-sub {
+            font-size: 9px;
+            line-height: 1.5;
+            color: var(--color-text-secondary);
+        }
+
+        .m-pills {
+            display: flex;
+            gap: 4px;
+            flex-wrap: wrap;
+        }
+
+        .m-pill {
+            font-size: 8px;
+            padding: 2px 6px;
+            border-radius: 99px;
+            border: 0.5px solid var(--color-border-secondary);
+            color: var(--color-text-secondary);
+        }
+
+        .m-foot {
+            font-size: 8px;
+            margin-top: auto;
+            color: var(--color-brand-mid);
+        }
+
+        .m-row {
+            display: flex;
+            gap: 8px;
+            align-items: flex-start;
+            flex: 1;
+        }
+
+        .m-col-left {
+            flex: 0 0 45%;
+        }
+
+        .m-col-right {
+            flex: 1;
+        }
+
+        .m-pain {
+            font-size: 8px;
+            line-height: 1.7;
+            color: var(--color-border-primary);
+        }
+
+        .m-solution {
+            font-size: 9px;
+            font-weight: 500;
+            color: var(--color-brand-gold);
+        }
+
+        .m-layers {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            margin-top: 6px;
+        }
+
+        .m-layer {
+            font-size: 8px;
+            padding: 3px 6px;
+            border-radius: 4px;
+            color: var(--color-brand-deep);
+            background: var(--color-border-primary);
+        }
+
+        /* 规格列样式 */
+        .spec-col {
+            padding: 16px;
+            border-right: 1px solid var(--color-border-tertiary);
+        }
+
+        .spec-col:last-child {
+            border-right: none;
+        }
+
+        .sr {
+            margin-bottom: 12px;
+        }
+
+        .sr:last-child {
+            margin-bottom: 0;
+        }
+
+        .sl {
+            font-size: 12px;
+            color: var(--color-text-tertiary);
+            margin-bottom: 4px;
+            font-weight: 500;
+        }
+
+        .sv {
+            font-size: 13px;
+            color: var(--color-text-primary);
+            line-height: 1.6;
+        }
+
+        .sv em {
+            font-style: normal;
+            color: var(--color-brand-mid);
+            font-weight: 500;
+        }
+
+        .sv .warn {
+            color: var(--color-text-warning);
+            font-weight: 500;
+        }
+
+        .swatches {
+            display: flex;
+            gap: 6px;
+            margin: 6px 0;
+        }
+
+        .sw {
+            width: 18px;
+            height: 18px;
+            border-radius: 4px;
+            border: 1px solid var(--color-border-tertiary);
+        }
+
+        .size-tag {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 500;
+            padding: 3px 9px;
+            border-radius: 4px;
+            margin-right: 6px;
+            background: var(--color-brand-light);
+            color: var(--color-brand-deep);
+        }
+
+        /* 团单样式 */
+        .tuan-section {
+            margin: 0 20px 24px;
+        }
+
+        .tuan-hd {
+            font-size: 13px;
+            font-weight: 500;
+            color: var(--color-text-secondary);
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 16px;
+            background: var(--color-background-secondary);
+            border-radius: var(--border-radius-md);
+        }
+
+        .tbadge {
+            font-size: 11px;
+            padding: 3px 10px;
+            border-radius: 99px;
+            font-weight: 500;
+        }
+
+        .tbadge-l {
+            background: var(--color-tuan-light);
+            color: var(--color-brand-deep);
+        }
+
+        .tbadge-t {
+            background: var(--color-tuan-theme);
+            color: #0C447C;
+        }
+
+        .tbadge-c {
+            background: var(--color-tuan-convert);
+            color: #27500A;
+        }
+
+        .tuan-card {
+            background: var(--color-background-primary);
+            border: 1px solid var(--color-border-tertiary);
+            border-radius: var(--border-radius-lg);
+            overflow: hidden;
+            margin-bottom: 12px;
+        }
+
+        .tuan-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 10px 16px;
+            border-bottom: 1px solid var(--color-border-tertiary);
+            background: var(--color-background-secondary);
+        }
+
+        .tuan-body {
+            display: grid;
+            grid-template-columns: auto 1fr 1fr 1fr;
+            gap: 0;
+        }
+
+        .tuan-prev {
+            padding: 16px 12px;
+            border-right: 1px solid var(--color-border-tertiary);
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            align-items: center;
+            background: var(--color-background-secondary);
+        }
+
+        .mock-11-sm {
+            width: 90px;
+            height: 90px;
+            border-radius: 6px;
+            padding: 12px 10px;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            background: var(--color-brand-light);
+        }
+
+        .ms-tag {
+            font-size: 8px;
+            padding: 2px 6px;
+            border-radius: 99px;
+            align-self: flex-start;
+            background: var(--color-border-primary);
+            color: var(--color-brand-deep);
+        }
+
+        .ms-name {
+            font-size: 12px;
+            font-weight: 500;
+            line-height: 1.3;
+            color: var(--color-brand-deep);
+        }
+
+        .ms-desc {
+            font-size: 9px;
+            line-height: 1.5;
+            flex: 1;
+            color: var(--color-text-secondary);
+        }
+
+        .ms-price {
+            font-size: 10px;
+            font-weight: 600;
+            margin-top: auto;
+            color: var(--color-brand-gold);
+        }
+
+        .ms-btn {
+            font-size: 8px;
+            padding: 3px 8px;
+            border-radius: 4px;
+            align-self: flex-start;
+            margin-top: 4px;
+            background: var(--color-brand-mid);
+            color: white;
+        }
+
+        .ms-swatches {
+            display: flex;
+            gap: 4px;
+            margin-top: 6px;
+        }
+
+        .ms-sw {
+            width: 14px;
+            height: 14px;
+            border-radius: 3px;
+            border: 1px solid var(--color-border-tertiary);
+        }
+
+        .tspec {
+            padding: 14px 16px;
+            border-right: 1px solid var(--color-border-tertiary);
+        }
+
+        .tspec:last-child {
+            border-right: none;
+        }
+
+        .ts {
+            margin-bottom: 10px;
+        }
+
+        .ts:last-child {
+            margin-bottom: 0;
+        }
+
+        .tl {
+            font-size: 12px;
+            color: var(--color-text-tertiary);
+            margin-bottom: 4px;
+            font-weight: 500;
+        }
+
+        .tv {
+            font-size: 13px;
+            color: var(--color-text-primary);
+            line-height: 1.6;
+        }
+
+        .tv em {
+            font-style: normal;
+            color: var(--color-brand-mid);
+            font-weight: 500;
+        }
+
+        /* 团单说明 */
+        .tuan-desc {
+            background: var(--color-background-secondary);
+            border-radius: var(--border-radius-lg);
+            padding: 16px 20px;
+            margin: 0 20px 20px;
+            font-size: 14px;
+            color: var(--color-text-secondary);
+            line-height: 1.7;
+            border: 1px solid var(--color-border-tertiary);
+        }
+
+        .tuan-desc strong {
+            color: var(--color-text-primary);
+            font-weight: 600;
+        }
+
+        /* 响应式适配 */
+        @media (max-width: 768px) {
+            .spec-banner {
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+            
+            .img-body {
+                grid-template-columns: 1fr;
+            }
+            
+            .img-preview {
+                border-right: none;
+                border-bottom: 1px solid var(--color-border-tertiary);
+            }
+            
+            .spec-col {
+                border-right: none;
+                border-bottom: 1px solid var(--color-border-tertiary);
+            }
+            
+            .tuan-body {
+                grid-template-columns: 1fr;
+            }
+            
+            .tuan-prev {
+                border-right: none;
+                border-bottom: 1px solid var(--color-border-tertiary);
+            }
+            
+            .tspec {
+                border-right: none;
+                border-bottom: 1px solid var(--color-border-tertiary);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <!-- 尺寸规格总览 -->
+        <div class="spec-banner">
+            <div class="sb-col">
+                <div class="sb-label">入口图规格</div>
+                <div class="sb-type">
+                    <div class="frame-11">
+                        <div class="frame-label">1 : 1</div>
+                        <div class="frame-size">800×800px</div>
+                    </div>
+                    <div>
+                        <div class="sv" style="font-size:14px;"><em>800×800px</em>（推荐）</div>
+                        <div class="sv" style="margin-top:4px;">展示位置：美团商户搜索页列表缩略图</div>
+                        <div class="sv" style="margin-top:2px;">展示方式：<em>小尺寸缩略图</em>，需在极小尺寸下仍清晰传达核心信息</div>
+                    </div>
+                </div>
+                <div class="sb-notes">
+                    <em>构图原则：</em>信息极度精简，主标题字号要大，1~2个核心卖点，安全区距边缘留 <em>40px</em> 以上；整体像「品牌logo」而非「海报」<br>
+                    <em>关键限制：</em>搜索页列表中与竞争对手并列展示，<span style="color:var(--color-text-warning);">文字过小/颜色过浅会完全看不清</span>
+                </div>
+            </div>
+            <div class="sb-col">
+                <div class="sb-label">轮播图规格</div>
+                <div class="sb-type">
+                    <div class="frame-169">
+                        <div class="frame-label">16 : 9</div>
+                        <div class="frame-size">1280×720px</div>
+                    </div>
+                    <div>
+                        <div class="sv" style="font-size:14px;"><em>1280×720px</em>（推荐）</div>
+                        <div class="sv" style="margin-top:4px;">展示位置：店铺内页面轮播横幅</div>
+                        <div class="sv" style="margin-top:2px;">展示方式：<em>全宽大图展示</em>，用户已进店，可承载更丰富内容</div>
+                    </div>
+                </div>
+                <div class="sb-notes">
+                    <em>构图原则：</em>横版宽幅，可做左文右图或全版面场景图叠文字；安全区距两侧各留 <em>60px</em>，距上下各留 <em>40px</em>；可展示课程结构图、人物照片+文字等丰富内容<br>
+                    <em>关键限制：</em>手机端显示宽度有限，<span style="color:var(--color-text-warning);">字号不低于28px，核心文案放中央安全区内</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== 入口图 ===== -->
+        <div class="chapter">
+            <div class="ch-title">A · 入口图（1:1 · 800×800px · 搜索列表页）</div>
+
+            <div class="card">
+                <div class="card-header">
+                    <span class="num-badge">入口图</span>
+                    <span class="card-title">表达力，是职场竞争力</span>
+                    <span class="card-purpose">搜索页第一印象 · 决定用户点不点进来</span>
+                </div>
+                <div class="img-body">
+                    <div class="img-preview">
+                        <div class="pv-label">1:1 效果</div>
+                        <div class="mock-11" style="background:var(--color-brand-light);">
+                            <span class="m-tag" style="background:var(--color-border-primary);color:var(--color-brand-deep);">新励成</span>
+                            <div class="m-h1-11" style="color:var(--color-brand-deep);">表达力<br>是职场<br>竞争力</div>
+                            <div class="m-sub" style="color:var(--color-text-secondary);">向上管理·跨部门·晋升</div>
+                            <div class="m-foot" style="color:var(--color-brand-mid);">演讲口才培训</div>
+                        </div>
+                        <div class="sv" style="font-size:11px;color:var(--color-text-tertiary);text-align:center;margin-top:6px;">↑ 搜索列表缩略图效果</div>
+                    </div>
+                    <div class="spec-col">
+                        <div class="sr">
+                            <div class="sl">尺寸规格</div>
+                            <div class="sv"><span class="size-tag">800 × 800 px</span>正方形，72dpi用于线上展示</div>
+                        </div>
+                        <div class="sr">
+                            <div class="sl">构图方式</div>
+                            <div class="sv"><em>文字主导型</em>：背景用品牌色块（深紫/浅紫），主标题居中大字，下方1行场景词，底部品牌名。<em>不放人物照片</em>——缩略图太小会变成模糊色块</div>
+                        </div>
+                        <div class="sr">
+                            <div class="sl">字号要求</div>
+                            <div class="sv">主标题：<em>最终印刷≥80px</em>（占图高约10%）；副标题≥36px；品牌名≥28px；一切文字在<em>缩小至100×100px</em>时仍需可辨认</div>
+                        </div>
+                        <div class="sr">
+                            <div class="sl">安全区</div>
+                            <div class="sv">四周留白各 <em>≥40px</em>，核心文字集中在中央 720×720px 区域内</div>
+                        </div>
+                    </div>
+                    <div class="spec-col">
+                        <div class="sr">
+                            <div class="sl">配色规范</div>
+                            <div class="swatches">
+                                <div class="sw" style="background:var(--color-brand-deep);"></div>
+                                <div class="sw" style="background:var(--color-brand-light);"></div>
+                                <div class="sw" style="background:var(--color-brand-gold);"></div>
+                                <div class="sw" style="background:#FFFFFF;"></div>
+                            </div>
+                            <div class="sv">深紫底色 + 白色主标题（<em>高对比</em>，缩略图场景下最清晰）；或浅紫底 + 深紫文字；金色点缀品牌感</div>
+                        </div>
+                        <div class="sr">
+                            <div class="sl">关键设计原则</div>
+                            <div class="sv">搜索页<em>竞品并排展示</em>，需在0.5秒内传达：「这是口才培训」+「职场方向」+「品牌感强」；<span class="warn">避免</span>放太多元素、用浅色背景+浅色文字</div>
+                        </div>
+                        <div class="sr">
+                            <div class="sl">与竞品区分</div>
+                            <div class="sv">大多数口才培训入口图用红橙色+励志大字；上海门店用<em>深紫+金色</em>，一眼看出「这家更高端精英」</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- ===== 轮播图 ===== -->
+        <div class="chapter">
+            <div class="ch-title">B · 店铺轮播图（16:9 · 1280×720px · 店铺内页）</div>
+
+            <!-- 轮播1 -->
+            <div class="card">
+                <div class="card-header">
+                    <span class="num-badge">轮播 1</span>
+                    <span class="card-title">职场表达系统方法论</span>
+                    <span class="card-purpose">建立「有体系」认知 · 用户已进店，可承载丰富内容</span>
+                </div>
+                <div class="img-body">
+                    <div class="img-preview">
+                        <div class="pv-label">16:9 效果</div>
+                        <div class="mock-169" style="background:#F5F4FF;">
+                            <div class="m-sub" style="color:var(--color-text-secondary);font-size:10px;">课程体系</div>
+                            <div class="m-row">
+                                <div class="m-col-left">
+                                    <div class="m-layers">
+                                        <div class="m-layer" style="background:var(--color-border-primary);color:var(--color-brand-deep);">基础层</div>
+                                        <div class="m-layer" style="background:var(--color-border-secondary);color:var(--color-brand-deep);">进阶层</div>
+                                        <div class="m-layer" style="background:var(--color-brand-mid);color:var(--color-brand-light);">高阶层</div>
+                                    </div>
+                                </div>
+                                <div class="m-col-right">
+                                    <div class="m-h1-169" style="color:var(--color-brand-deep);">系统方法论<br>不只是技巧</div>
+                                    <div class="m-sub" style="color:var(--color-text-secondary);margin-top:4px;">有框架·有体系·可复用</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="sv" style="font-size:11px;color:var(--color-text-tertiary);text-align:center;margin-top:6px;">↑ 店铺内全宽横图效果</div>
+                    </div>
+                    <div class="spec-col">
+                        <div class="sr">
+                            <div class="sl">尺寸规格</div>
+                            <div class="sv"><span class="size-tag">1280 × 720 px</span>横版，16:9比例</div>
+                        </div>
+                        <div class="sr">
+                            <div class="sl">构图方式</div>
+                            <div class="sv"><em>左图右文</em>：左侧60%放课程体系架构图（阶梯/金字塔/分层结构图），右侧40%放标题+说明文字</div>
+                        </div>
+                        <div class="sr">
+                            <div class="sl">左侧图形内容</div>
+                            <div class="sv">三层阶梯图：基础层（结构化表达）→ 进阶层（职场场景实战）→ 高阶层（影响力与深度），<em>深紫渐进色阶</em>，每层有1行说明文字</div>
+                        </div>
+                        <div class="sr">
+                            <div class="sl">安全区</div>
+                            <div class="sv">左右各留 <em>60px</em>，上下各留 <em>40px</em>；核心文字落在中央 1160×640px 区域</div>
+                        </div>
+                    </div>
+                    <div class="spec-col">
+                        <div class="sr">
+                            <div class="sl">配色规范</div>
+                            <div class="swatches">
+                                <div class="sw" style="background:#F5F4FF;"></div>
+                                <div class="sw" style="background:var(--color-border-primary);"></div>
+                                <div class="sw" style="background:var(--color-brand-mid);"></div>
+                                <div class="sw" style="background:var(--color-brand-deep);"></div>
+                            </div>
+                            <div class="sv">浅紫底色 · 深紫渐进色阶 · 白色文字标注</div>
+                        </div>
+                        <div class="sr">
+                            <div class="sl">字号要求</div>
+                            <div class="sv">标题≥48px；架构图内文字≥28px；说明文字≥24px；<em>16:9宽幅字号可比入口图小</em>，因展示尺寸更大</div>
+                        </div>
+                        <div class="sr">
+                            <div class="sl">设计风格</div>
+                            <div class="sv">商务PPT质感，<em>咨询公司方法论框架图</em>风格；横版宽幅让架构图有足够展开空间，这是1:1入口图做不到的</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 轮播2 -->
+            <div class="card">
+                <div class="card-header">
+                    <span class="num-badge">轮播 2</span>
+                    <span class="card-title">向上管理与汇报表达</span>
+                    <span class="card-purpose">精准命中痛点 · 场景图+文字组合</span>
+                </div>
+                <div class="img-body">
+                    <div class="img-preview">
+                        <div class="pv-label">16:9 效果</div>
+                        <div class="mock-169" style="background:var(--color-brand-deep);">
+                            <div class="m-row" style="flex:1;align-items:center;">
+                                <div class="m-col-left">
+                                    <div class="m-sub" style="color:var(--color-border-secondary);">你是否遇到过</div>
+                                    <div class="m-pain" style="color:var(--color-border-primary);">汇报没重点<br>领导总打断<br>晋升卡在表达</div>
+                                </div>
+                                <div class="m-col-right">
+                                    <div style="width:1px;height:55px;background:var(--color-text-secondary);margin:0 auto 8px;"></div>
+                                    <div class="m-solution" style="color:var(--color-brand-gold);">向上管理<br>表达训练</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="spec-col">
+                        <div class="sr">
+                            <div class="sl">尺寸规格</div>
+                            <div class="sv"><span class="size-tag">1280 × 720 px</span></div>
+                        </div>
+                        <div class="sr">
+                            <div class="sl">构图方式</div>
+                            <div class="sv"><em>左文右图</em>：左侧40%放3条痛点问句（深底白字），中间竖线分隔，右侧60%放一张真实会议室汇报场景照片，照片上叠加深色蒙版+解决方案文字</div>
+                        </div>
+                        <div class="sr">
+                            <div class="sl">痛点文案</div>
+                            <div class="sv">「汇报时逻辑不清晰，领导总说说重点」<br>「跨部门沟通推不动，说了等于没说」<br>「晋升答辩关键时刻表达卡壳」</div>
+                        </div>
+                        <div class="sr">
+                            <div class="sl">右侧照片要求</div>
+                            <div class="sv">会议室场景，1人站立汇报，听众专注，<em>真实职场感而非培训感</em>，照片上叠加40%深色蒙版</div>
+                        </div>
+                    </div>
+                    <div class="spec-col">
+                        <div class="sr">
+                            <div class="sl">配色规范</div>
+                            <div class="swatches">
+                                <div class="sw" style="background:var(--color-brand-deep);"></div>
+                                <div class="sw" style="background:var(--color-text-secondary);"></div>
+                                <div class="sw" style="background:var(--color-brand-gold);"></div>
+                                <div class="sw" style="background:#FFFFFF;"></div>
+                            </div>
+                            <div class="sv">深紫黑底色 · 金色解决方案标题 · 白/浅紫色痛点文字</div>
+                        </div>
+                        <div class="sr">
+                            <div class="sl">16:9专属优势</div>
+                            <div class="sv">宽幅可做<em>左痛点+右场景图</em>的双版式，视觉冲击强；这种排版在1:1正方形中做不了</div>
+                        </div>
+                        <div class="sr">
+                            <div class="sl">字号要求</div>
+                            <div class="sv">痛点文字≥32px；解决方案标题≥56px金色；蒙版层透明度40-60%</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 轮播3 -->
+            <div class="card">
+                <div class="card-header">
+                    <span class="num-badge">轮播 3</span>
+                    <span class="card-title">思维逻辑深度训练</span>
+                    <span class="card-purpose">差异化卖点 · 高客单吸引 · 上海专属</span>
+                </div>
+                <div class="img-body">
+                    <div class="img-preview">
+                        <div class="pv-label">16:9 效果</div>
+                        <div class="mock-169" style="background:var(--color-brand-gray);">
+                            <div class="m-row" style="flex:1;align-items:center;gap:10px;">
+                                <div style="flex:1;">
+                                    <div class="m-sub" style="color:#888780;">上海专属模块</div>
+                                    <div class="m-h1-169" style="color:#2C2C2A;font-size:14px;">思维逻辑<br>深度训练</div>
+                                    <div class="m-sub" style="color:#5F5E5A;margin-top:4px;">结构化·逻辑分析·深度表达</div>
+                                </div>
+                                <div style="width:55px;height:55px;border-radius:4px;background:#E0DFDA;display:flex;align-items:center;justify-content:center;">
+                                    <div style="width:32px;height:32px;border:1.5px solid var(--color-brand-mid);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:8px;color:var(--color-text-secondary);">逻辑</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="spec-col">
+                        <div class="sr">
+                            <div class="sl">尺寸规格</div>
+                            <div class="sv"><span class="size-tag">1280 × 720 px</span></div>
+                        </div>
+                        <div class="sr">
+                            <div class="sl">构图方式</div>
+                            <div class="sv"><em>全版面设计型</em>：浅灰底，左侧2/3放「思维逻辑」大字+课程亮点列表，右侧1/3放逻辑树/思维导图示意图形，整体「商业书籍封面」质感</div>
+                        </div>
+                        <div class="sr">
+                            <div class="sl">图形元素</div>
+                            <div class="sv">右侧配一个简洁的<em>逻辑树图形</em>（3级分支），线条感，深紫色，配合「结构化思维」主题；图形面积不超过总版面30%</div>
+                        </div>
+                        <div class="sr">
+                            <div class="sl">文案内容</div>
+                            <div class="sv">主标题：「思维逻辑深度训练」；副标：「结构化思维 · 逻辑分析 · 深度表达」；角标：「上海专属模块」</div>
+                        </div>
+                    </div>
+                    <div class="spec-col">
+                        <div class="sr">
+                            <div class="sl">配色规范</div>
+                            <div class="swatches">
+                                <div class="sw" style="background:var(--color-brand-gray);"></div>
+                                <div class="sw" style="background:#D3D1C7;"></div>
+                                <div class="sw" style="background:var(--color-brand-mid);"></div>
+                                <div class="sw" style="background:#2C2C2A;"></div>
+                            </div>
+                            <div class="sv">浅灰底 · 灰色辅助 · 深紫点缀 · 深灰文字 · 沉稳高质感</div>
+                        </div>
+                        <div class="sr">
+                            <div class="sl">16:9专属优势</div>
+                            <div class="sv">宽幅让逻辑树图形有充分展开空间，<em>横版可完整呈现3级分支</em>；1:1版会很挤</div>
+                        </div>
+                        <div class="sr">
+                            <div class="sl">设计风格</div>
+                            <div class="sv">「高端商业书籍封面」质感，<em>极简留白</em>，字体级差营造深度感，体现「这家机构不一样」</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 轮播4 -->
+            <div class="card">
+                <div class="card-header">
+                    <span class="num-badge">轮播 4</span>
+                    <span class="card-title">学员晋升真实案例</span>
+                    <span class="card-purpose">社会证明 · 建立信任</span>
+                </div>
+                <div class="img-body">
+                    <div class="img-preview">
+                        <div class="pv-label">16:9 效果</div>
+                        <div class="mock-169" style="background:#F8F7FF;border:1px solid var(--color-border-primary);">
+                            <div class="m-sub" style="color:var(--color-text-secondary);font-size:10px;">学员真实案例</div>
+                            <div class="m-row" style="gap:6px;margin-top:6px;">
+                                <div style="background:#FFFFFF;border:1px solid var(--color-border-primary);border-radius:4px;padding:6px;flex:1;">
+                                    <div style="font-size:8px;color:var(--color-brand-deep);font-weight:500;">陈女士 · 金融</div>
+                                    <div style="font-size:8px;color:var(--color-text-secondary);margin-top:3px;">「3个月后晋升部门负责人」</div>
+                                    <div style="font-size:8px;color:var(--color-brand-gold);margin-top:2px;">✓ 晋升成功</div>
+                                </div>
+                                <div style="background:#FFFFFF;border:1px solid var(--color-border-primary);border-radius:4px;padding:6px;flex:1;">
+                                    <div style="font-size:8px;color:var(--color-brand-deep);font-weight:500;">王先生 · 咨询</div>
+                                    <div style="font-size:8px;color:var(--color-text-secondary);margin-top:3px;">「汇报获高管认可，拿到核心项目」</div>
+                                    <div style="font-size:8px;color:var(--color-brand-gold);margin-top:2px;">✓ 获关键项目</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="spec-col">
+                        <div class="sr">
+                            <div class="sl">尺寸规格</div>
+                            <div class="sv"><span class="size-tag">1280 × 720 px</span></div>
+                        </div>
+                        <div class="sr">
+                            <div class="sl">构图方式</div>
+                            <div class="sv"><em>多卡片横排</em>：横版可并排展示2-3个学员案例卡片，每张卡片：头像首字母圆圈 + 姓名行业 + 引用语 + 成果标签；宽幅天然适合横排卡片</div>
+                        </div>
+                        <div class="sr">
+                            <div class="sl">每个案例结构</div>
+                            <div class="sv">① 职位行业标签 ② 学前困扰1句 ③ 学后成果1句（<em>金色高亮</em>）④ 结果标签：「晋升成功」「获核心项目」等</div>
+                        </div>
+                        <div class="sr">
+                            <div class="sl">案例选取</div>
+                            <div class="sv">优先<em>外企/金融/咨询</em>行业，结果具体可信，避免「提升了很多」等模糊表达</div>
+                        </div>
+                    </div>
+                    <div class="spec-col">
+                        <div class="sr">
+                            <div class="sl">配色规范</div>
+                            <div class="swatches">
+                                <div class="sw" style="background:#F8F7FF;"></div>
+                                <div class="sw" style="background:#FFFFFF;"></div>
+                                <div class="sw" style="background:var(--color-border-primary);"></div>
+                                <div class="sw" style="background:var(--color-brand-gold);"></div>
+                            </div>
+                            <div class="sv">浅紫底 · 白色卡片 · 浅紫细边框 · 金色成果标注</div>
+                        </div>
+                        <div class="sr">
+                            <div class="sl">16:9专属优势</div>
+                            <div class="sv">横版可<em>并排2-3个案例</em>，形成「很多人都成功了」的群体效应；正方形只能放1个，说服力弱</div>
+                        </div>
+                        <div class="sr">
+                            <div class="sl">设计风格</div>
+                            <div class="sv">LinkedIn人物卡片感，<em>真实感强</em>，不用卡通插图，体现「真实学员，真实成果」</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 轮播5 -->
+            <div class="card">
+                <div class="card-header">
+                    <span class="num-badge">轮播 5</span>
+                    <span class="card-title">精英同学圈与资源链接</span>
+                    <span class="card-purpose">圈层附加价值 · 情感共鸣</span>
+                </div>
+                <div class="img-body">
+                    <div class="img-preview">
+                        <div class="pv-label">16:9 效果</div>
+                        <div class="mock-169" style="background:#1a1535;">
+                            <div class="m-sub" style="color:var(--color-border-secondary);font-size:9px;">你的同学来自</div>
+                            <div style="display:flex;gap:4px;flex-wrap:wrap;margin:4px 0;">
+                                <span style="font-size:8px;background:var(--color-text-secondary);color:var(--color-border-primary);padding:2px 6px;border-radius:3px;">外资银行</span>
+                                <span style="font-size:8px;background:var(--color-text-secondary);color:var(--color-border-primary);padding:2px 6px;border-radius:3px;">咨询公司</span>
+                                <span style="font-size:8px;background:var(--color-text-secondary);color:var(--color-border-primary);padding:2px 6px;border-radius:3px;">互联网大厂</span>
+                                <span style="font-size:8px;background:var(--color-text-secondary);color:var(--color-border-primary);padding:2px 6px;border-radius:3px;">律师事务所</span>
+                            </div>
+                            <div style="font-size:9px;color:var(--color-brand-gold);font-weight:500;margin-top:4px;">精英圈层 · 资源共享</div>
+                        </div>
+                    </div>
+                    <div class="spec-col">
+                        <div class="sr">
+                            <div class="sl">尺寸规格</div>
+                            <div class="sv"><span class="size-tag">1280 × 720 px</span></div>
+                        </div>
+                        <div class="sr">
+                            <div class="sl">构图方式</div>
+                            <div class="sv"><em>左文右照</em>：左侧45%放「你的同学来自」+行业标签矩阵；右侧55%放课后小组活动真实照片（3-6人职业装互动），照片叠深色蒙版</div>
+                        </div>
+                        <div class="sr">
+                            <div class="sl">行业标签内容</div>
+                            <div class="sv">「外资银行 · 四大咨询 · 互联网大厂 · 律师事务所 · 知名外企 · 头部基金」每个标签单独一个胶囊，横版宽幅可铺满</div>
+                        </div>
+                        <div class="sr">
+                            <div class="sl">照片要求</div>
+                            <div class="sv">会议室/咖啡馆小组交流，<em>职业装为主</em>，自然互动状态，体现「同频精英在一起」</div>
+                        </div>
+                    </div>
+                    <div class="spec-col">
+                        <div class="sr">
+                            <div class="sl">配色规范</div>
+                            <div class="swatches">
+                                <div class="sw" style="background:#1a1535;"></div>
+                                <div class="sw" style="background:var(--color-text-secondary);"></div>
+                                <div class="sw" style="background:var(--color-brand-gold);"></div>
+                                <div class="sw" style="background:var(--color-border-primary);"></div>
+                            </div>
+                            <div class="sv">深紫黑沉浸底色 · 金色圈层标题 · 中紫行业标签 · 浅紫辅助文字</div>
+                        </div>
+                        <div class="sr">
+                            <div class="sl">16:9专属优势</div>
+                            <div class="sv">横版<em>行业标签可铺2行×6个</em>，信息密度高；宽幅右侧放照片做氛围渲染，正方形很难同时承载</div>
+                        </div>
+                        <div class="sr">
+                            <div class="sl">策略说明</div>
+                            <div class="sv">第5张压轴放，属于<em>情感共鸣型</em>，不说课程内容，说「来了你会遇到什么样的人」</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- ===== 团单 ===== -->
+        <div class="chapter">
+            <div class="ch-title">C · 团单主图（1:1 · 800×800px · 团单列表页展示）</div>
+
+            <div class="tuan-desc">
+                团单主图同为 <strong>1:1 正方形</strong>，与入口图尺寸一致（800×800px），展示在团单列表中。构图原则：<strong>团单类型角标 + 课程名称大字 + 1句核心卖点 + 价格</strong>，信息层级清晰，一眼看出「这是什么课、多少钱、有什么用」。
+            </div>
+
+            <div class="tuan-section">
+                <div class="tuan-hd">
+                    <span class="tbadge tbadge-l">引流团单 · 3个</span>
+                    <span style="font-size:12px;color:var(--color-text-tertiary);font-weight:400;margin-left:8px;">视觉轻量，低门槛感，突出「免费/低价」</span>
+                </div>
+
+                <div class="tuan-card">
+                    <div class="tuan-header">
+                        <span class="num-badge" style="font-size:10px;">引流 1</span>
+                        <span style="font-size:14px;font-weight:500;color:var(--color-text-primary);">【职场表达力测评】</span>
+                        <span style="font-size:11px;color:var(--color-text-tertiary);margin-left:auto;">1:1 · 800×800px</span>
+                    </div>
+                    <div class="tuan-body">
+                        <div class="tuan-prev">
+                            <div class="pv-label">1:1 效果</div>
+                            <div class="mock-11-sm" style="background:var(--color-brand-light);">
+                                <span class="ms-tag" style="background:var(--color-border-primary);color:var(--color-brand-deep);">免费测评</span>
+                                <div class="ms-name" style="color:var(--color-brand-deep);">职场表达力<br>诊断报告</div>
+                                <div class="ms-desc" style="color:var(--color-text-secondary);">发现你的表达瓶颈所在</div>
+                                <div class="ms-price" style="color:var(--color-brand-gold);">¥0</div>
+                                <div class="ms-btn" style="background:var(--color-brand-mid);color:var(--color-brand-light);">立即测评</div>
+                                <div class="ms-swatches">
+                                    <div class="ms-sw" style="background:var(--color-brand-light);"></div>
+                                    <div class="ms-sw" style="background:var(--color-brand-mid);"></div>
+                                    <div class="ms-sw" style="background:var(--color-brand-gold);"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tspec">
+                            <div class="ts">
+                                <div class="tl">构图方式</div>
+                                <div class="tv">正方形版面，<em>报告/图表视觉</em>为主图——雷达图展示表达力各维度，体现专业诊断感；上方角标「免费测评」，下方醒目价格¥0</div>
+                            </div>
+                            <div class="ts">
+                                <div class="tl">主图元素</div>
+                                <div class="tv">雷达图（逻辑/台风/说服力/情商4维度）+ 「诊断报告」字样 + 品牌标识</div>
+                            </div>
+                        </div>
+                        <div class="tspec">
+                            <div class="ts">
+                                <div class="tl">配色</div>
+                                <div class="tv">浅紫底 · 深紫主色 · 金色数据高亮，<em>专业工具型</em>视觉</div>
+                            </div>
+                            <div class="ts">
+                                <div class="tl">价格展示</div>
+                                <div class="tv">「¥0」或「¥9.9」<em>金色大字</em>放右下角，正方形版面右下是视觉扫描终点，价格放这里冲击力最强</div>
+                            </div>
+                        </div>
+                        <div class="tspec">
+                            <div class="ts">
+                                <div class="tl">文案</div>
+                                <div class="tv">「测一测：你的职场表达力在哪个段位？」一句话点明价值</div>
+                            </div>
+                            <div class="ts">
+                                <div class="tl">1:1构图注意</div>
+                                <div class="tv">正方形版面<em>信息要精简</em>，雷达图+课程名+价格3个元素即可，不放多余说明文字</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tuan-card">
+                    <div class="tuan-header">
+                        <span class="num-badge" style="font-size:10px;">引流 2</span>
+                        <span style="font-size:14px;font-weight:500;color:var(--color-text-primary);">【逻辑表达能力诊断】</span>
+                        <span style="font-size:11px;color:var(--color-text-tertiary);margin-left:auto;">1:1 · 800×800px</span>
+                    </div>
+                    <div class="tuan-body">
+                        <div class="tuan-prev">
+                            <div class="pv-label">1:1 效果</div>
+                            <div class="mock-11-sm" style="background:var(--color-brand-gray);">
+                                <span class="ms-tag" style="background:#D3D1C7;color:#2C2C2A;">逻辑诊断</span>
+                                <div class="ms-name" style="color:#2C2C2A;">说了半天<br>没听懂？</div>
+                                <div class="ms-desc" style="color:#5F5E5A;">找出逻辑表达根本问题</div>
+                                <div class="ms-price" style="color:var(--color-brand-mid);">¥19.9</div>
+                                <div class="ms-btn" style="background:var(--color-brand-deep);color:var(--color-brand-gray);">立即诊断</div>
+                                <div class="ms-swatches">
+                                    <div class="ms-sw" style="background:var(--color-brand-gray);"></div>
+                                    <div class="ms-sw" style="background:var(--color-brand-deep);"></div>
+                                    <div class="ms-sw" style="background:var(--color-brand-mid);"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tspec">
+                            <div class="ts">
+                                <div class="tl">构图方式</div>
+                                <div class="tv">正方形对半分：<em>上半部分</em>深色底放大痛点句「说了半天，没听懂？」，<em>下半部分</em>浅色底放解决方案+价格；强烈上下对比制造视觉冲击</div>
+                            </div>
+                            <div class="ts">
+                                <div class="tl">上半画面</div>
+                                <div class="tv">深灰底，白色大字痛点句，字号尽量大，<em>让人一眼看到痛</em></div>
+                            </div>
+                        </div>
+                        <div class="tspec">
+                            <div class="ts">
+                                <div class="tl">下半画面</div>
+                                <div class="tv">浅灰底，「逻辑表达诊断」课程名 + ¥19.9 + 「立即诊断」按钮，干净清晰</div>
+                            </div>
+                            <div class="ts">
+                                <div class="tl">配色</div>
+                                <div class="tv">深灰黑+浅灰双色分割，深紫点缀，<em>严肃理性，区别于其他课程的活泼风格</em></div>
+                            </div>
+                        </div>
+                        <div class="tspec">
+                            <div class="ts">
+                                <div class="tl">1:1注意</div>
+                                <div class="tv">正方形上下分割<em>比例约45:55</em>，上半痛点区稍小，下半信息区稍大，视觉更稳定</div>
+                            </div>
+                            <div class="ts">
+                                <div class="tl">字号</div>
+                                <div class="tv">痛点句≥64px · 课程名≥48px · 价格≥56px（金色加粗）</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tuan-card">
+                    <div class="tuan-header">
+                        <span class="num-badge" style="font-size:10px;">引流 3</span>
+                        <span style="font-size:14px;font-weight:500;color:var(--color-text-primary);">【1次职场表达公开课】</span>
+                        <span style="font-size:11px;color:var(--color-text-tertiary);margin-left:auto;">1:1 · 800×800px</span>
+                    </div>
+                    <div class="tuan-body">
+                        <div class="tuan-prev">
+                            <div class="pv-label">1:1 效果</div>
+                            <div class="mock-11-sm" style="background:var(--color-brand-deep);">
+                                <span class="ms-tag" style="background:var(--color-text-secondary);color:var(--color-border-primary);">公开课</span>
+                                <div class="ms-name" style="color:var(--color-brand-light);">职场表达<br>公开课</div>
+                                <div class="ms-desc" style="color:var(--color-border-secondary);">感受方法论与精英圈层</div>
+                                <div class="ms-price" style="color:var(--color-brand-gold);">¥49</div>
+                                <div class="ms-btn" style="background:var(--color-brand-gold);color:var(--color-brand-deep);">立即报名</div>
+                                <div class="ms-swatches">
+                                    <div class="ms-sw" style="background:var(--color-brand-deep);"></div>
+                                    <div class="ms-sw" style="background:var(--color-text-secondary);"></div>
+                                    <div class="ms-sw" style="background:var(--color-brand-gold);"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tspec">
+                            <div class="ts">
+                                <div class="tl">构图方式</div>
+                                <div class="tv"><em>课堂照片做底图</em>，全版面铺满，叠加60%深紫色蒙版，文字浮在上方；正方形构图裁取课堂中央部分，确保有人物+教室感</div>
+                            </div>
+                            <div class="ts">
+                                <div class="tl">底图要求</div>
+                                <div class="tv">课堂全景照片，多人坐在明亮教室，讲师站台，<em>裁成正方形时保留人物主体</em></div>
+                            </div>
+                        </div>
+                        <div class="tspec">
+                            <div class="ts">
+                                <div class="tl">文字层</div>
+                                <div class="tv">顶部「公开课」角标→中部「职场表达公开课」大字→底部「¥49 · 感受精英圈层」，三层文字从上到下排列</div>
+                            </div>
+                            <div class="ts">
+                                <div class="tl">配色</div>
+                                <div class="tv">深紫蒙版 · 白色文字 · 金色价格与角标</div>
+                            </div>
+                        </div>
+                        <div class="tspec">
+                            <div class="ts">
+                                <div class="tl">1:1注意</div>
+                                <div class="tv">底图裁成正方形时<em>避开头顶和脚</em>，取胸部以上至头顶的人物区域，保留教室感</div>
+                            </div>
+                            <div class="ts">
+                                <div class="tl">蒙版透明度</div>
+                                <div class="tv">50-65%，<em>保证文字清晰可读</em>的前提下还能透出照片氛围</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tuan-section">
+                <div class="tuan-hd">
+                    <span class="tbadge tbadge-t">体验团单 · 4个</span>
+                    <span style="font-size:12px;color:var(--color-text-tertiary);font-weight:400;margin-left:8px;">场景关键词突出，「学完能用」的结果感</span>
+                </div>
+
+                <div class="tuan-card">
+                    <div class="tuan-header">
+                        <span class="num-badge" style="background:var(--color-tuan-theme);color:#0C447C;font-size:10px;">体验 1</span>
+                        <span style="font-size:14px;font-weight:500;color:var(--color-text-primary);">【向上管理表达体验课】</span>
+                        <span style="font-size:11px;color:var(--color-text-tertiary);margin-left:auto;">1:1 · 800×800px</span>
+                    </div>
+                    <div class="tuan-body">
+                        <div class="tuan-prev">
+                            <div class="pv-label">1:1 效果</div>
+                            <div class="mock-11-sm" style="background:var(--color-tuan-theme);">
+                                <span class="ms-tag" style="background:#B5D4F4;color:#042C53;">体验课</span>
+                                <div class="ms-name" style="color:#0C447C;">向上管理<br>表达体验课</div>
+                                <div class="ms-desc" style="color:#185FA5;">让领导认可你的汇报</div>
+                                <div class="ms-price" style="color:var(--color-brand-mid);">¥99</div>
+                                <div class="ms-btn" style="background:#0C447C;color:var(--color-tuan-theme);">立即报名</div>
+                                <div class="ms-swatches">
+                                    <div class="ms-sw" style="background:var(--color-tuan-theme);"></div>
+                                    <div class="ms-sw" style="background:#0C447C;"></div>
+                                    <div class="ms-sw" style="background:var(--color-brand-mid);"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tspec">
+                            <div class="ts">
+                                <div class="tl">构图方式</div>
+                                <div class="tv">正方形版面，<em>场景关键词居中大字</em>「向上管理」占主视觉，下方一行结果句，底部价格+按钮</div>
+                            </div>
+                            <div class="ts">
+                                <div class="tl">核心视觉</div>
+                                <div class="tv">「向上管理」4个字占画面高度30%，加粗深蓝色，背景用浅蓝色渐变，突出职场专业感</div>
+                            </div>
+                        </div>
+                        <div class="tspec">
+                            <div class="ts">
+                                <div class="tl">配色规范</div>
+                                <div class="tv">浅蓝底色 · 深蓝主文字 · 紫色价格点缀，<em>职场商务感</em>，区别于引流单的浅紫风格</div>
+                            </div>
+                            <div class="ts">
+                                <div class="tl">结果句要求</div>
+                                <div class="tv">「让领导认可你的汇报」「晋升答辩不卡壳」等<em>具体可感知</em>的结果，避免「提升表达能力」等空泛表述</div>
+                            </div>
+                        </div>
+                        <div class="tspec">
+                            <div class="ts">
+                                <div class="tl">字号层级</div>
+                                <div class="tv">场景词≥72px · 结果句≥36px · 价格≥48px · 按钮文字≥24px</div>
+                            </div>
+                            <div class="ts">
+                                <div class="tl">1:1适配要点</div>
+                                <div class="tv">正方形版面<em>上下留白各50px</em>，核心文字居中，避免顶部/底部被裁切</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="tuan-card">
+                    <div class="tuan-header">
+                        <span class="num-badge" style="background:var(--color-tuan-theme);color:#0C447C;font-size:10px;">体验 2</span>
+                        <span style="font-size:14px;font-weight:500;color:var(--color-text-primary);">【跨部门沟通表达课】</span>
+                        <span style="font-size:11px;color:var(--color-text-tertiary);margin-left:auto;">1:1 · 800×800px</span>
+                    </div>
+                    <div class="tuan-body">
+                        <div class="tuan-prev">
+                            <div class="pv-label">1:1 效果</div>
+                            <div class="mock-11-sm" style="background:#F0F7FF;">
+                                <span class="ms-tag" style="background:#9DC8F2;color:#06386C;">体验课</span>
+                                <div class="ms-name" style="color:#06386C;">跨部门沟通<br>表达课</div>
+                                <div class="ms-desc" style="color:#206AA9;">推动项目落地不费力</div>
+                                <div class="ms-price" style="color:var(--color-brand-mid);">¥129</div>
+                                <div class="ms-btn" style="background:#06386C;color:#F0F7FF;">立即报名</div>
+                                <div class="ms-swatches">
+                                    <div class="ms-sw" style="background:#F0F7FF;"></div>
+                                    <div class="ms-sw" style="background:#06386C;"></div>
+                                    <div class="ms-sw" style="background:var(--color-brand-mid);"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tspec">
+                            <div class="ts">
+                                <div class="tl">构图方式</div>
+                                <div class="tv">正方形左侧30%放极简图标（握手/协作图形），右侧70%放文字区：标题+结果+价格，<em>图文结合</em>但不杂乱</div>
+                            </div>
+                            <div class="ts">
+                                <div class="tl">图标设计</div>
+                                <div class="tv">极简线条风格，深蓝色单线条，无填充色，<em>避免图标抢文字风头</em>，仅做视觉
